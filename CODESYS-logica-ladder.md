@@ -17,9 +17,9 @@ A diferencia del control físico instantáneo por eventos, la simulación en COD
 * **Botón de Restablecimiento (*Reset*):** Reinicia los acumuladores de tiempo de los temporizadores, devolviendo el tanque a la condición inicial de reposo ($H4$).
 
 #### Diagrama de Contactos con Temporización (Ladder en CODESYS)
-![Diagrama Ladder CODESYS](Pega_aqui_el_enlace_de_la_imagen_del_ladder_codesys)
 
----
+
+<img width="1217" height="814" alt="Screenshot 2026-10-03 135504" src="https://github.com/user-attachments/assets/35bea809-7c2d-4922-9ece-023f8876029c" />
 
 ### 2. Interfaz HMI e Integración Gráfica
 La pantalla de visualización HMI vincula directamente las variables temporizadas con la animación gráfica del sistema:
